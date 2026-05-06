@@ -1,0 +1,15 @@
+# C build outputs
+*.o
+*.a
+*.so
+*.dylib
+*.dSYM/
+trapseal
+test_runner
+
+# Local run artifacts
+*.sample
+*.out
+.built
+.failed
+.DS_Store
